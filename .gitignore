@@ -1,0 +1,38 @@
+# Dependencies & builds
+node_modules/
+.next/
+out/
+dist/
+build/
+__pycache__/
+.venv/
+*.pyc
+
+# Env / secrets (GRID API keys go in .env.local, never committed)
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# JetBrains: keep .idea tracked (encouraged by hackathon rules as evidence),
+# but drop per-user noise
+.idea/workspace.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/dictionaries/
+
+# Raw GRID downloads can be large; commit only the processed/cached subset
+data/raw/
+
+# Sky's The Limit 2026 hackathon data: licensed, must not be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+# Decompressed copies or extracts built from the data
+*.parquet
+*.sqlite
+*.duckdb
